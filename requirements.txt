@@ -274,7 +274,7 @@ wagtail==7.4.2
     #   wagtailmedia
 wagtail-ab-testing==0.14
     # via -r requirements.in
-wagtail-color-panel==1.8.1
+wagtail-color-panel==2.0.0
     # via -r requirements.in
 wagtail-factories==4.5.0
     # via -r requirements.in
