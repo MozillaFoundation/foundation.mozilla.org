@@ -73,6 +73,7 @@ pluggy==1.6.0
     # via
     #   pytest
     #   pytest-cov
+    #   pytest-xdist
 ptvsd==4.3.2
     # via -r dev-requirements.in
 pycodestyle==2.14.0
@@ -97,7 +98,7 @@ pytest-split==0.11.0
     # via -r dev-requirements.in
 pytest-sugar==1.1.1
     # via -r dev-requirements.in
-pytest-xdist==3.8.0
+pytest-xdist==3.9.0
     # via -r dev-requirements.in
 pytokens==0.4.1
     # via black
